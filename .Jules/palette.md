@@ -1,0 +1,3 @@
+## 2024-05-24 - [Documentation as the Primary User Interface]
+**Learning:** In a documentation-centric repository that distributes binaries (e.g., PyInstaller-bundled executables), the `README.md` acts as the primary "User Interface." Micro-UX improvements should focus on enhancing scannability, discoverability, and accessibility of the documentation itself.
+**Action:** When working on "Palette" tasks in documentation-only repositories, prioritize adding Table of Contents (ToC) for navigation, using GitHub-native alert blocks for visual prominence, and providing direct, actionable links to key repository areas like Releases and Issues.

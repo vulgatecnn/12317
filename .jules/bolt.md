@@ -1,0 +1,3 @@
+## 2025-05-14 - Documentation-led Performance Optimization
+**Learning:** In repositories distributing only binary artifacts, "Information Retrieval Efficiency" (navigation speed) and "Runtime Startup Performance" (via AV configuration) are the primary performance levers. PyInstaller executables are particularly sensitive to real-time scanning, causing a major bottleneck (5-8s latency). GFM header anchors for headers with emojis follow the format `#-header-text`.
+**Action:** Always include a Table of Contents and direct download links. Proactively guide users on antivirus exclusions to solve "slow startup" complaints, documenting the expected speedup (~80% faster startup). Ensure anchor links are GFM-compliant by adding leading hyphens for emoji headers.

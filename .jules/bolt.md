@@ -1,0 +1,3 @@
+## 2026-04-11 - Documentation-based Performance Optimization
+**Learning:** In repositories containing only documentation and binaries (like those distributed via PyInstaller), performance optimizations can be achieved through "Information Retrieval Efficiency" and user guidance for runtime performance. PyInstaller executables suffer from high startup latency (5-8s) due to AV scanning, which can be optimized to <1s via exclusion.
+**Action:** Use Table of Contents and direct Release links to improve discovery speed; provide AV exclusion tips to improve perceived and actual application startup performance.

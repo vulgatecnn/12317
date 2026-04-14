@@ -1,0 +1,3 @@
+## 2024-04-14 - [Documentation-centric UX Improvements]
+**Learning:** In repositories that primarily distribute binary executables, the `README.md` acts as the main user interface. Using GitHub-native alert blocks (`[!IMPORTANT]`, `[!WARNING]`) and a Table of Contents significantly improves information discoverability and reduces user friction for critical tasks like downloading and troubleshooting antivirus issues.
+**Action:** Always prioritize clear navigation and visual hierarchy (e.g., alert blocks, backticks for UI elements) in documentation-only repositories to guide users through the installation and support process.

@@ -1,0 +1,3 @@
+## 2025-05-14 - README UX Enhancement for Documentation-Only Repo
+**Learning:** In repositories that serve primarily as a documentation and distribution point for binaries, the README acts as the main user interface. Utilizing GitHub-native alert blocks (`[!IMPORTANT]`, `[!WARNING]`) significantly improves the visual hierarchy and ensures critical information (like download links and security warnings) is not missed. Using relative links like `[Releases](releases)` also improves portability.
+**Action:** For documentation-centric projects, prioritize structured navigation (TOC), visual emphasis for call-to-actions, and clear feedback loops for support.

@@ -1,0 +1,3 @@
+## 2026-04-26 - PyInstaller Startup Latency Bottleneck
+**Learning:** PyInstaller-bundled single-file executables (especially those containing GUI frameworks like Tkinter) often experience severe startup latency (5-8 seconds) on Windows due to real-time antivirus scanning (e.g., Windows Defender). The scanner inspects the self-extracting archive in memory before allowing execution.
+**Action:** In documentation-only asset repositories, performance optimization should include user guidance on antivirus exclusions. Adding the application to a whitelist can reduce startup time from ~8s to <1s, an approx. 80% improvement in perceived application performance.

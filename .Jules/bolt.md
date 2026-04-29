@@ -1,0 +1,3 @@
+## 2026-04-29 - [Optimizing Retrieval Efficiency in Source-Code-Free Asset Repository]
+**Learning:** In repositories containing only binary assets and documentation (no source code), Bolt performance optimizations are redefined as improving 'Information Retrieval Efficiency' (e.g., Table of Contents, direct links) and 'Application Startup' guidance (e.g., antivirus exclusions). Traditional code optimizations are impossible without source.
+**Action:** When working in documentation-only asset repositories, focus on structural navigation improvements and documenting OS-level performance bottlenecks like AV latency.

@@ -1,0 +1,3 @@
+## 2026-05-02 - [Documentation-Level Performance Leverage]
+**Learning:** In repositories containing only pre-compiled assets and no source code, traditional performance optimizations (caching, algorithm improvements, etc.) are impossible. Documentation becomes the primary lever for performance, specifically targeting "Information Retrieval Efficiency" (navigation speed) and "User Discovery Speed" (startup latency guidance via AV exclusions).
+**Action:** When working in asset-only repositories, prioritize structural improvements to the README (Table of Contents, Alert Blocks) and provide technical guidance for OS-level bottlenecks like antivirus false positives.

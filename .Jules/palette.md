@@ -1,0 +1,3 @@
+## 2026-05-06 - Enhancing Trust and Scannability in Asset-Only Repositories
+**Learning:** In repositories that distribute pre-compiled binaries via documentation, the README.md acts as the primary user interface. Applying standard UX principles like a Table of Contents for scannability, GitHub-native alert blocks for visual hierarchy, and structured feedback sections for support significantly reduces user friction and builds product trust.
+**Action:** Prioritize visual hierarchy (alert blocks) and navigation (ToC) in documentation-centric projects to ensure users can quickly find critical information and feel confident using the provided assets.

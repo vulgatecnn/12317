@@ -1,0 +1,3 @@
+## 2026-05-11 - Performance in Asset-Only Repositories
+**Learning:** In repositories containing only binary assets and documentation, performance leverage is found in "Information Retrieval Efficiency" (scannability) and "User Discovery Speed" (mitigating startup latency). For PyInstaller-bundled apps, documentation-based antivirus exclusion guidance is a critical performance fix that can reduce startup times from ~8s to <1s.
+**Action:** Implement Table of Contents for documentation navigation and provide specific antivirus exclusion tips for executable assets to improve overall user experience and application responsiveness.

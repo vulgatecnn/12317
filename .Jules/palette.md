@@ -1,0 +1,3 @@
+## 2026-05-12 - [Documentation UI/UX Best Practices]
+**Learning:** In documentation-centric repositories, the README.md acts as the primary user interface. Applying UX principles such as a Table of Contents for navigation and GitHub-native alert blocks for visual hierarchy significantly improves information retrieval efficiency and accessibility for screen readers. Standardizing headers with emojis and providing structured feedback instructions also reduces user friction.
+**Action:** Always implement a Table of Contents when documentation exceeds two screens and use GitHub-native alert blocks instead of manual bold/emoji combinations for critical information.

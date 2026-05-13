@@ -1,0 +1,3 @@
+## 2026-05-13 - [Documentation-based Performance Optimization]
+**Learning:** In asset-only repositories where source code is unavailable, performance optimization shifts from code-level changes to documentation-level improvements. Enhancing "Information Retrieval Efficiency" through scannability (ToC, alert blocks) and "Application Startup Speed" by guiding users on antivirus exclusions are high-impact optimizations for the end-user experience.
+**Action:** Always audit the README for navigation friction and address known runtime performance bottlenecks (like PyInstaller startup latency) through clear, visually-distinct technical guidance.

@@ -1,0 +1,3 @@
+## 2026-05-18 - Standardizing Documentation UX in Asset-Only Repositories
+**Learning:** For repositories where the README is the primary UI (due to lack of source code), visual hierarchy and scannability are the most impactful UX improvements. Implementing a Table of Contents and standardized GitHub-native alert blocks significantly improves Information Retrieval Efficiency and accessibility.
+**Action:** Always implement a Table of Contents and categorized alert blocks (TIP, IMPORTANT, WARNING, CAUTION) when the documentation exceeds two screen lengths to ensure navigation efficiency and highlight critical information.

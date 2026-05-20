@@ -1,0 +1,3 @@
+## 2026-05-19 - Information Retrieval Efficiency in Documentation-centric Repositories
+**Learning:** In repositories where the README is the primary user interface, Information Retrieval Efficiency (IRE) is the most impactful UX factor. This is significantly improved by implementing a Table of Contents for navigation and using GitHub-native alert blocks to create visual hierarchy for critical technical guidance (like antivirus exclusions).
+**Action:** Always implement a Table of Contents and use standardized alert blocks ([!IMPORTANT], [!WARNING], [!CAUTION]) when the README exceeds two screen lengths or contains critical usage/safety information.

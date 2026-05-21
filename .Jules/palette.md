@@ -1,0 +1,3 @@
+## 2026-05-20 - Information Retrieval Efficiency in Asset-Only Repositories
+**Learning:** In repositories where the README is the primary user interface and no source code is provided, Information Retrieval Efficiency (IRE) becomes the most critical UX metric. This is best achieved through a clear Table of Contents and the use of GitHub-native alert blocks ([!TIP], [!IMPORTANT], [!CAUTION]) to create a strong visual hierarchy for essential information.
+**Action:** Always implement a Table of Contents for documentation exceeding two screen lengths and use standardized alert blocks to highlight critical technical guidance or legal requirements.

@@ -1,0 +1,3 @@
+## 2026-05-20 - [Information Retrieval Efficiency (IRE) as Primary UX]
+**Learning:** In repositories containing only binary assets and documentation, the README.md effectively becomes the application's user interface. Accessibility and UX in this context are measured by "Information Retrieval Efficiency" (IRE)—how quickly and easily a user can find critical technical specs and safety warnings.
+**Action:** Prioritize a Table of Contents for documentation exceeding two screen lengths and use standardized GitHub-native alert blocks ([!TIP], [!IMPORTANT], [!CAUTION]) to create a scannable visual hierarchy.

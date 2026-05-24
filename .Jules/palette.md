@@ -1,0 +1,3 @@
+## 2026-05-20 - [Information Retrieval Efficiency in Asset-Only Repositories]
+**Learning:** In repositories where a pre-compiled executable is the primary deliverable, the `README.md` acts as the user interface. Information Retrieval Efficiency (IRE) becomes the critical UX metric, which is significantly improved by implementing a Table of Contents for navigation and utilizing GitHub-native alert blocks ([!TIP], [!IMPORTANT], [!CAUTION]) to establish visual hierarchy for critical warnings and performance tips.
+**Action:** Always implement a Table of Contents and structured alert blocks in documentation-centric repositories to ensure key information (like antivirus exclusion guidance and issue reporting) is immediately discoverable.

@@ -1,0 +1,3 @@
+## 2026-05-20 - Improve README Information Retrieval Efficiency (IRE)
+**Learning:** In documentation-only repositories, the README serves as the primary user interface. Improving its Information Retrieval Efficiency (IRE) through a Table of Contents and standardized GitHub-native alert blocks ([!TIP], [!CAUTION]) significantly enhances navigation and accessibility, especially for users with screen readers or those seeking quick answers.
+**Action:** Always implement a Table of Contents for READMEs exceeding two screen lengths and use relative links (e.g., `[Issues](issues)`) for repository targets to ensure portability and consistency with project standards.

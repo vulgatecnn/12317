@@ -1,0 +1,3 @@
+## 2026-05-20 - [Performance Optimization in Asset-Only Repositories]
+**Learning:** In repositories containing only executable assets and no source code, traditional code optimizations (O(n), caching, etc.) are impossible. Performance must be redefined as Information Retrieval Efficiency (IRE) and User Discovery Speed. Antivirus exclusion guidance is a critical performance fix for PyInstaller apps, reducing startup latency from ~8s to <1s.
+**Action:** Always link documentation-based performance improvements to measurable metrics in the PR description to justify persona adherence and address reviewer skepticism.

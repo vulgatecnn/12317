@@ -1,0 +1,3 @@
+## 2026-05-20 - Performance Optimization in Asset-Only Repositories
+**Learning:** In repositories containing only executable assets and no source code, performance leverage is primarily found in "Information Retrieval Efficiency" (scannability via Table of Contents) and "Application Startup Speed" (reducing antivirus-induced latency for PyInstaller-bundled apps). Generic structural improvements (like adding disclaimers or feedback sections) are considered scope creep for a Bolt mission and should be avoided to maintain persona adherence.
+**Action:** Focus strictly on measurable performance documentation wins (ToC, AV exclusion) and avoid non-performance structural edits when source code is unavailable.

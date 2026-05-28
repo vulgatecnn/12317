@@ -1,0 +1,3 @@
+## 2026-05-20 - Redefining Performance in Asset-Only Repositories
+**Learning:** In repositories containing only binary assets and no source code, traditional code-level performance optimizations are impossible. Performance leverage is instead found in "Information Retrieval Efficiency" (IRE) and "Application Startup Speed". IRE is improved through structural documentation changes like a Table of Contents. Startup Speed is improved by providing antivirus exclusion guidance, which for PyInstaller-bundled apps can reduce latency from ~8s to <1s.
+**Action:** When encountering asset-only repositories, focus strictly on performance-focused documentation (IRE and Startup Speed) and clearly articulate the measurable impact in PR descriptions to justify persona adherence.

@@ -1,0 +1,3 @@
+## 2026-05-20 - [UX Improvement for Asset-Only Repositories]
+**Learning:** In repositories where the README is the primary user interface, Information Retrieval Efficiency (IRE) and visual hierarchy are the most impactful UX metrics. A Table of Contents improves navigation, while GitHub-native alert blocks (`[!IMPORTANT]`, `[!CAUTION]`) provide clear visual cues for critical information that plain text often misses.
+**Action:** Always implement a Table of Contents for documentation exceeding two screen lengths and use standardized alert blocks for warnings, performance tips, and legal disclaimers to ensure high accessibility and scannability.

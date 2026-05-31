@@ -1,0 +1,3 @@
+## 2026-05-31 - [Scope Adherence in Asset-Only Repositories]
+**Learning:** In repositories without source code, Bolt's performance leverage is primarily in "Application Startup Speed" (e.g., antivirus exclusion guidance). Including non-performance documentation improvements (Table of Contents, formatting) alongside these technical tips is perceived as "noise" and leads to PR rejection for over-reaching scope.
+**Action:** Focus strictly on ONE technical optimization per PR. If the optimization is documentation-based (like AV whitelisting), justify it with measurable metrics (e.g., reducing startup from 8s to <1s) and omit all other structural edits.

@@ -1,0 +1,3 @@
+## 2026-06-01 - Optimizing PyInstaller Startup Latency and Information Retrieval Efficiency
+**Learning:** In asset-only repositories where the primary distribution is a PyInstaller-bundled executable, performance bottlenecks manifest as high startup latency (~8s) due to antivirus scanning and low Information Retrieval Efficiency (IRE) in documentation. Antivirus exclusion guidance and Table of Contents are critical optimizations that reduce 'time-to-first-success'.
+**Action:** Implement antivirus exclusion tips to reduce startup time from ~8s to <1s. In asset-only repositories, focus strictly on one technical optimization to avoid rejection due to scope creep.

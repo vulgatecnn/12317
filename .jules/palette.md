@@ -1,0 +1,3 @@
+## 2026-05-30 - [Information Retrieval Efficiency in Asset-only Repos]
+**Learning:** In documentation-centric repositories, Information Retrieval Efficiency (IRE) is the primary UX metric. Integrating critical support sections (like "Problem Feedback") from secondary files into the main README significantly reduces user friction. Also, GitHub's internal anchor generation strips emojis from header slugs, requiring TOC links to use only the text portion of the header.
+**Action:** Always integrate core support/usage info into the main entry point and verify TOC anchor slugs against emoji-less text.

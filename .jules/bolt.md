@@ -1,0 +1,3 @@
+## 2026-06-02 - PyInstaller Startup Latency Optimization
+**Learning:** In asset-only repositories where the application is distributed as a standalone PyInstaller executable, the primary performance bottleneck is often antivirus scanning during the extraction and initialization phase. This can cause a 5-10 second delay on startup.
+**Action:** Provide explicit antivirus exclusion guidance in the documentation. This is the most effective way to improve "time-to-first-success" when source-level optimizations (like build flag changes) are not possible due to the absence of build scripts or source code.

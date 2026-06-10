@@ -1,0 +1,3 @@
+## 2026-06-10 - Improving IRE in Asset-Only Repositories
+**Learning:** In repositories containing only binary assets and documentation, UX/accessibility (Information Retrieval Efficiency - IRE) is measurably improved by implementing a Table of Contents with emoji-compatible anchors and using visual hierarchy through GitHub-native alert blocks ([!IMPORTANT], [!CAUTION]).
+**Action:** When working on asset-only repositories, prioritize documentation scannability by adding a Table of Contents and emphasizing critical information (Notes, Disclaimers) with appropriate alert blocks to reduce user discovery latency.

@@ -1,0 +1,3 @@
+## 2026-06-18 - Improve Information Retrieval Efficiency (IRE) in README
+**Learning:** For asset-only repositories lacking source code, the primary UX lever is Information Retrieval Efficiency (IRE). Implementing a Table of Contents with correct emoji-prefixed anchor slugs and using visual hierarchy through GitHub-native alert blocks ([!IMPORTANT], [!CAUTION]) significantly reduces cognitive load and improves documentation scannability.
+**Action:** Always implement a Table of Contents and use GFM alert blocks for critical notes and disclaimers in documentation-only repositories to enhance user guidance.

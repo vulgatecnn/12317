@@ -1,0 +1,3 @@
+## 2026-06-21 - Asset-only repository performance lever
+**Learning:** In repositories containing only binary assets (represented here by documentation and release descriptions) and no source code, the primary performance bottlenecks are environmental (e.g., antivirus scanning of the distributed PyInstaller binary) and cognitive (Information Retrieval Efficiency). Traditional code optimizations are impossible.
+**Action:** Focus on documentation-based mitigations like antivirus exclusion guidance to reduce startup latency (~8s to <1s) and improving IRE via Table of Contents and GFM alerts to minimize "time-to-success" for the user.

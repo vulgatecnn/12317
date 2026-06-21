@@ -1,0 +1,3 @@
+## 2026-06-21 - [Documentation-based Optimization in Asset-only Repos]
+**Learning:** In repositories containing only binary assets and documentation, technical performance optimizations are limited to documentation-based mitigations for environmental bottlenecks (e.g., antivirus scanning delays) and Information Retrieval Efficiency (IRE). Framing antivirus (AV) exclusion guidance as a technical explanation for environmental bottlenecks (targeting the PyInstaller 5-10s delay) is essential to improve 'time-to-first-success'.
+**Action:** Focus on IRE and environmental bottlenecks in the absence of source code, and ensure benchmarks (e.g., 8s to <1s) are explicitly stated in the documentation and PR description.

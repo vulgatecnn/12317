@@ -1,0 +1,3 @@
+## 2026-06-22 - [Documentation-based Optimization in Asset-only Repositories]
+**Learning:** In repositories containing only binary assets and documentation (asset-only), traditional code-level optimizations are impossible. Technical performance optimizations must focus on mitigating environmental bottlenecks (like PyInstaller's antivirus scanning delay) through targeted documentation and improving Information Retrieval Efficiency (IRE).
+**Action:** Frame antivirus exclusion guidance as a technical performance mitigation in the README to reduce startup latency from ~8s to <1s, and justify this approach in the PR description by highlighting the lack of source code.

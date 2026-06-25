@@ -1,0 +1,3 @@
+## 2026-06-25 - Improved README Scannability and Hierarchy
+**Learning:** For asset-only repositories where documentation is the primary interface, Information Retrieval Efficiency (IRE) is a key UX lever. Using a Table of Contents and GFM alert blocks ([!TIP]) significantly improves the user's ability to quickly find and understand critical information, such as installation instructions and environment-specific performance mitigations (e.g., antivirus exclusion).
+**Action:** Always implement a Table of Contents with functional anchors and use visual hierarchy (GFM alerts) to highlight critical technical guidance in documentation-heavy projects.

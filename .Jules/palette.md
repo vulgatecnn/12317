@@ -1,0 +1,3 @@
+## 2026-06-26 - Improving IRE in Documentation-Only Repositories
+**Learning:** In asset-only repositories where the primary "interface" is the documentation, Information Retrieval Efficiency (IRE) is the most impactful UX lever. Consolidating support information (bug reporting) and project history (changelogs) from secondary files into a structured, scannable README.md significantly reduces the user's "Time-to-First-Success" (TFFS).
+**Action:** When working on projects without a frontend, prioritize README.md scannability using Table of Contents with functional anchors, GFM alert blocks for visual hierarchy, and inline code formatting for technical examples.

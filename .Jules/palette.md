@@ -1,0 +1,3 @@
+## 2026-06-27 - Information Retrieval Efficiency (IRE) as a UX Lever
+**Learning:** In asset-only repositories lacking source code, Information Retrieval Efficiency (IRE) is the primary UX lever. Scannability via a Table of Contents and visual hierarchy using GFM alert blocks significantly improves 'Time-to-First-Success' (TFFS) by making critical information like usage instructions and system requirements immediately accessible.
+**Action:** Always implement a Table of Contents with functional anchors and use GFM-native alert blocks for critical warnings or notes in documentation-heavy repositories.

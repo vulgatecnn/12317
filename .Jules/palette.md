@@ -1,0 +1,3 @@
+## 2026-06-29 - Improve README scannability and consolidate project info
+**Learning:** In asset-only repositories where the primary "interface" is documentation, Information Retrieval Efficiency (IRE) is the most impactful UX lever. Consolidating information from secondary files like `RELEASE_DESCRIPTION.txt` into `README.md` and using a Table of Contents significantly reduces the time-to-first-success (TFFS).
+**Action:** Always check for secondary documentation files and consolidate critical info into the main README, using functional anchors (emoji-stripped) and GFM alert blocks for visual hierarchy.

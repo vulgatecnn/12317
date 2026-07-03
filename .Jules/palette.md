@@ -1,0 +1,3 @@
+## 2026-07-03 - Improving README Information Retrieval Efficiency (IRE)
+**Learning:** In asset-only repositories where documentation is the primary interface, Information Retrieval Efficiency (IRE) is key. However, Table of Contents anchors must be carefully formatted to account for GitHub's header slugging (especially with emojis). Additionally, while integrating external logs, maintaining a concise, non-redundant core description is essential to avoid information overload.
+**Action:** When implementing TOCs, use plain headers for targets or verify emoji-compatible anchors. Prioritize information density and avoid duplicating features in a changelog if they are already highlighted.

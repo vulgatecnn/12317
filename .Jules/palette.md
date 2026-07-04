@@ -1,0 +1,3 @@
+## 2026-07-05 - Improving IRE in Asset-Only Repositories
+**Learning:** In repositories containing only binary assets and documentation, the `README.md` serves as the primary user interface. Information Retrieval Efficiency (IRE) is the most critical UX lever here. Implementing a Table of Contents with functional anchors, standardizing visual hierarchy with H2 headers, and using GFM alert blocks for high-priority information (like antivirus warnings) significantly reduces "Time-to-First-Success" (TFFS) for users.
+**Action:** Prioritize scannability and information centralization in `README.md` for projects without a traditional web or desktop GUI source code.

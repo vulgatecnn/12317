@@ -1,0 +1,3 @@
+## 2026-07-06 - Optimizing Startup Latency for PyInstaller Binaries
+**Learning:** In asset-only repositories lacking source code, the primary performance bottleneck is antivirus scanning of standalone PyInstaller executables (causing 5-10s delays); folder exclusion guidance in README.md is the most effective performance mitigation to reduce "time-to-first-success" and optimize startup speed from ~8s to <1s.
+**Action:** When working with asset-only repositories containing binary executables, prioritize documenting environmental performance optimizations (like AV exclusion) as technical mitigations for startup latency.

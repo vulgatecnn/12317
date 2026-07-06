@@ -1,0 +1,3 @@
+## 2026-07-01 - Improving IRE in Asset-Only Repositories
+**Learning:** For repositories consisting only of binary assets and documentation, the README.md serves as the primary user interface. Information Retrieval Efficiency (IRE) can be significantly improved by implementing a Table of Contents with functional, emoji-stripped anchors and using GFM alert blocks ([!IMPORTANT], [!CAUTION]) to create a clear visual hierarchy for critical information like antivirus warnings and disclaimers.
+**Action:** Always implement a Table of Contents and use standard GFM alert blocks for high-priority notes in documentation-heavy or asset-only repositories to reduce 'Time-to-First-Success'.

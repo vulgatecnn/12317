@@ -1,0 +1,3 @@
+## 2026-07-08 - [README.md IRE Optimization]
+**Learning:** In asset-only repositories lacking source code, the documentation *is* the primary interface. Improving Information Retrieval Efficiency (IRE) through Table of Contents with functional GitHub anchors (e.g., `#-text` for `## 📥 Text`), visual hierarchy with GFM alert blocks, and consolidation of redundant information (like merging System Requirements into File Information) significantly reduces "Time-to-First-Success" (TFFS).
+**Action:** Always verify TOC anchors against GitHub's slugging rules (stripping emojis, replacing leading spaces with hyphens) and use visual hierarchy (`> [!IMPORTANT]`) to highlight environmental constraints like antivirus false positives.
